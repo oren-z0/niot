@@ -5,7 +5,7 @@ export default function Hero() {
         nIoT.<span className="italic">space</span>
       </h1>
       <p className="text-xl text-gray-600 dark:text-gray-300 font-light">
-        Useful tools for Nostr & IoT
+        Useful tools for Bitcoin, Nostr and IoT
       </p>
     </section>
   );
