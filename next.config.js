@@ -13,6 +13,16 @@ const nextConfig = {
       },
     ];
   },
+  async headers() {
+    const isolation = [
+      { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+      { key: "Cross-Origin-Embedder-Policy", value: "require-corp" },
+    ];
+    return [
+      { source: "/kern-emulator", headers: isolation },
+      { source: "/kern-emulator/:path*", headers: isolation },
+    ];
+  },
 };
 
 export default nextConfig;
